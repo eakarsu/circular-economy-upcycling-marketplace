@@ -1,0 +1,4647 @@
+[
+  {
+    "name": "AI Predictive",
+    "canonicalKey": "ai predictive",
+    "aliases": [
+      "AI Predictive Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AIPredictive",
+      "/AIPredictivePage",
+      "/ai-predictive"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer",
+      "AIPetHealthMonitor"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/pet-health-monitor"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPetHealthMonitor",
+        "path": "frontend/src/pages/AIPredictivePage.js",
+        "route": "/AIPredictivePage",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:90",
+        "route": "/ai-predictive",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:44",
+        "route": "/ai-predictive",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AIPredictive.jsx",
+        "route": "/AIPredictive",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "AI Visual Appraise",
+    "canonicalKey": "ai appraise visual",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/items/:id/ai-visual-appraise"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:637",
+        "route": "/items/:id/ai-visual-appraise",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Agentic Upcycler That Walks Users From Waste Photo Page",
+    "canonicalKey": "agentic from photo that upcycler users walks waste",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AgenticUpcyclerThatWalksUsersFromWastePhotoPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/AgenticUpcyclerThatWalksUsersFromWastePhotoPage.jsx",
+        "route": "/AgenticUpcyclerThatWalksUsersFromWastePhotoPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Alerts",
+    "canonicalKey": "alert",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/Alerts",
+      "/alerts",
+      "/api/alerts",
+      "/api/inventory/alerts",
+      "/truck/:truckId/alerts",
+      "alerts"
+    ],
+    "sourceProjects": [
+      "AIBakeryProductionManager",
+      "AIBreweryCraftBeverageOps",
+      "AIClassifytravelersecurity",
+      "AIFuneralHomeOperationsManager",
+      "AIVendingMachineNetworkManager",
+      "footTruck",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/classifytravelersecurity",
+      "retail-commerce-consumer/food-bank-pantry-manager",
+      "retail-commerce-consumer/food-flow-order",
+      "retail-commerce-consumer/funeral-home-operations-manager",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIFuneralHomeOperationsManager",
+        "path": "server/index.js:721",
+        "route": "/api/alerts",
+        "originApp": "retail-commerce-consumer/funeral-home-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/dashboard.js:197",
+        "route": "/alerts",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:70",
+        "route": "alerts",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:15",
+        "route": "/alerts",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Alerts.jsx",
+        "route": "/Alerts",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Dashboard.jsx:14",
+        "route": "/alerts",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBakeryProductionManager",
+        "path": "backend/server.js:285",
+        "route": "/api/inventory/alerts",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIBreweryCraftBeverageOps",
+        "path": "frontend/src/App.jsx:65",
+        "route": "/alerts",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/inventory.js:238",
+        "route": "/truck/:truckId/alerts",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/permits.js:190",
+        "route": "/truck/:truckId/alerts",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIClassifytravelersecurity",
+        "path": "backend/routes/geofence.js:208",
+        "route": "/alerts",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIClassifytravelersecurity",
+        "path": "frontend/src/App.jsx:166",
+        "route": "/alerts",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIClassifytravelersecurity",
+        "path": "frontend/src/App.jsx:41",
+        "route": "/alerts",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIClassifytravelersecurity",
+        "path": "frontend/src/pages/Alerts.jsx",
+        "route": "/Alerts",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      }
+    ]
+  },
+  {
+    "name": "Anomaly Detection",
+    "canonicalKey": "anomaly detection",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/AnomalyDetection",
+      "/ai/anomaly-detection",
+      "/anomaly-detection",
+      "ai/anomaly-detection"
+    ],
+    "sourceProjects": [
+      "AIInventoryForecasting",
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/inventory-forecasting"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIInventoryForecasting",
+        "path": "backend/src/routes/ai.js:235",
+        "route": "/anomaly-detection",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/ai.js:102",
+        "route": "/anomaly-detection",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:76",
+        "route": "ai/anomaly-detection",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:21",
+        "route": "/ai/anomaly-detection",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/AnomalyDetection.jsx",
+        "route": "/AnomalyDetection",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Auction Price Suggest",
+    "canonicalKey": "auction price suggest",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/auction-price-suggest"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:1058",
+        "route": "/auction-price-suggest",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Auctions",
+    "canonicalKey": "auction",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/Auctions",
+      "/auctions"
+    ],
+    "sourceProjects": [
+      "AIAuctionHousePlatform",
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/marketplace-builder-platform"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "backend/routes/customViews.js:139",
+        "route": "/auctions",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "frontend/src/App.js:66",
+        "route": "/auctions",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "frontend/src/pages/Dashboard.js:8",
+        "route": "/auctions",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:86",
+        "route": "/auctions",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:40",
+        "route": "/auctions",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Auctions.jsx",
+        "route": "/Auctions",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Buyer Match",
+    "canonicalKey": "buyer match",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/BuyerMatch",
+      "/buyer-match",
+      "/tools/buyer-match"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:157",
+        "route": "/buyer-match",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:88",
+        "route": "/tools/buyer-match",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/BuyerMatch.jsx",
+        "route": "/BuyerMatch",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:6",
+        "route": "/tools/buyer-match",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Carbon Impact",
+    "canonicalKey": "carbon impact",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/CarbonImpact",
+      "/carbon-impact",
+      "/tools/carbon-impact"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:140",
+        "route": "/carbon-impact",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:87",
+        "route": "/tools/carbon-impact",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/CarbonImpact.jsx",
+        "route": "/CarbonImpact",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:5",
+        "route": "/tools/carbon-impact",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cash",
+    "canonicalKey": "cash",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Cash",
+      "/cash",
+      "cash"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:68",
+        "route": "cash",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:13",
+        "route": "/cash",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Cash.jsx",
+        "route": "/Cash",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Dashboard.jsx:12",
+        "route": "/cash",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cash Drawer",
+    "canonicalKey": "cash drawer",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CashDrawer",
+      "/cash-drawer"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:84",
+        "route": "/cash-drawer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:38",
+        "route": "/cash-drawer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/CashDrawer.jsx",
+        "route": "/CashDrawer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cashless Recon",
+    "canonicalKey": "cashless recon",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CashlessRecon"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/CashlessRecon.jsx",
+        "route": "/CashlessRecon",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf AI Demand Forecaster By Machine Location Time",
+    "canonicalKey": "ai by cf demand forecaster location machine time",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfAiDemandForecasterByMachineLocationTime"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/CfAiDemandForecasterByMachineLocationTime.jsx",
+        "route": "/CfAiDemandForecasterByMachineLocationTime",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf AI Demand Forecaster By Machine Location Time For",
+    "canonicalKey": "ai by cf demand for forecaster location machine time",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/cf-ai-demand-forecaster-by-machine-location-time-for"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:81",
+        "route": "/cf-ai-demand-forecaster-by-machine-location-time-for",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Agentic Valuation",
+    "canonicalKey": "agentic cf valuation",
+    "aliases": [
+      "Cf Agentic Valuation Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CFAgenticValuationPage",
+      "/cf-agentic-valuation"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:94",
+        "route": "/cf-agentic-valuation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:46",
+        "route": "/cf-agentic-valuation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/CFAgenticValuationPage.jsx",
+        "route": "/CFAgenticValuationPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Cashless Wallet Qr Integration For Modern Vending",
+    "canonicalKey": "cashless cf for integration modern qr vending wallet",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfCashlessWalletQrIntegrationForModernVending",
+      "/cf-cashless-wallet-qr-integration-for-modern-vending"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:86",
+        "route": "/cf-cashless-wallet-qr-integration-for-modern-vending",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/CfCashlessWalletQrIntegrationForModernVending.jsx",
+        "route": "/CfCashlessWalletQrIntegrationForModernVending",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Compliance Automation",
+    "canonicalKey": "automation cf compliance",
+    "aliases": [
+      "Cf Compliance Automation Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CFComplianceAutomationPage",
+      "/cf-compliance-automation"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:95",
+        "route": "/cf-compliance-automation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:47",
+        "route": "/cf-compliance-automation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/CFComplianceAutomationPage.jsx",
+        "route": "/CFComplianceAutomationPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Customer Segmentation Marketing",
+    "canonicalKey": "cf customer marketing segmentation",
+    "aliases": [
+      "Cf Customer Segmentation Marketing Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CFCustomerSegmentationMarketingPage",
+      "/cf-customer-segmentation-marketing"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:97",
+        "route": "/cf-customer-segmentation-marketing",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:49",
+        "route": "/cf-customer-segmentation-marketing",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/CFCustomerSegmentationMarketingPage.jsx",
+        "route": "/CFCustomerSegmentationMarketingPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Dynamic Pricing Recommendations By Demand Inventory Seasonality",
+    "canonicalKey": "by cf demand dynamic inventory pricing recommendations seasonality",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfDynamicPricingRecommendationsByDemandInventorySeasonality",
+      "/cf-dynamic-pricing-recommendations-by-demand-inventory-seasonality"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:83",
+        "route": "/cf-dynamic-pricing-recommendations-by-demand-inventory-seasonality",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/CfDynamicPricingRecommendationsByDemandInventorySeasonality.jsx",
+        "route": "/CfDynamicPricingRecommendationsByDemandInventorySeasonality",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Loan Default Prediction Intervention",
+    "canonicalKey": "cf default intervention loan prediction",
+    "aliases": [
+      "Cf Loan Default Prediction Intervention Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CFLoanDefaultPredictionInterventionPage",
+      "/cf-loan-default-prediction-intervention"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:98",
+        "route": "/cf-loan-default-prediction-intervention",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:50",
+        "route": "/cf-loan-default-prediction-intervention",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/CFLoanDefaultPredictionInterventionPage.jsx",
+        "route": "/CFLoanDefaultPredictionInterventionPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Predictive Maintenance Based On Telemetry Signatures",
+    "canonicalKey": "based cf maintenance on predictive signature telemetry",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfPredictiveMaintenanceBasedOnTelemetrySignatures",
+      "/cf-predictive-maintenance-based-on-telemetry-signatures"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:84",
+        "route": "/cf-predictive-maintenance-based-on-telemetry-signatures",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/CfPredictiveMaintenanceBasedOnTelemetrySignatures.jsx",
+        "route": "/CfPredictiveMaintenanceBasedOnTelemetrySignatures",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Pricing Recommendation Engine",
+    "canonicalKey": "cf engine pricing recommendation",
+    "aliases": [
+      "Cf Pricing Recommendation Engine Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CFPricingRecommendationEnginePage",
+      "/cf-pricing-recommendation-engine"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:96",
+        "route": "/cf-pricing-recommendation-engine",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:48",
+        "route": "/cf-pricing-recommendation-engine",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/CFPricingRecommendationEnginePage.jsx",
+        "route": "/CFPricingRecommendationEnginePage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Route Optimizer Minimizing Collection Restocking Distance",
+    "canonicalKey": "cf collection distance minimizing optimizer restocking route",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfRouteOptimizerMinimizingCollectionRestockingDistance",
+      "/cf-route-optimizer-minimizing-collection-restocking-distance"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:82",
+        "route": "/cf-route-optimizer-minimizing-collection-restocking-distance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/CfRouteOptimizerMinimizingCollectionRestockingDistance.jsx",
+        "route": "/CfRouteOptimizerMinimizingCollectionRestockingDistance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Cf Theft Detection Identifying Cash Inventory Discrepancies",
+    "canonicalKey": "cash cf detection discrepancy identifying inventory theft",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CfTheftDetectionIdentifyingCashInventoryDiscrepancies",
+      "/cf-theft-detection-identifying-cash-inventory-discrepancies"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:85",
+        "route": "/cf-theft-detection-identifying-cash-inventory-discrepancies",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/CfTheftDetectionIdentifyingCashInventoryDiscrepancies.jsx",
+        "route": "/CfTheftDetectionIdentifyingCashInventoryDiscrepancies",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Check Stolen",
+    "canonicalKey": "check stolen",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/items/:id/check-stolen"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:747",
+        "route": "/items/:id/check-stolen",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Close",
+    "canonicalKey": "close",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/close"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/cash-drawer.js:116",
+        "route": "/:id/close",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Counterfeit Check",
+    "canonicalKey": "check counterfeit",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/counterfeit-check"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:287",
+        "route": "/counterfeit-check",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Customer Lifetime Value",
+    "canonicalKey": "customer lifetime value",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/customer-lifetime-value"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:1109",
+        "route": "/customer-lifetime-value",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Customer Risk Score",
+    "canonicalKey": "customer risk score",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/customer-risk-score"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:485",
+        "route": "/customer-risk-score",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Daily Summary",
+    "canonicalKey": "daily summary",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/daily-summary"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/reports.js:170",
+        "route": "/daily-summary",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Dynamic Pricing V2",
+    "canonicalKey": "dynamic pricing v2",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/DynamicPricingV2"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/DynamicPricingV2.jsx",
+        "route": "/DynamicPricingV2",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Ebay",
+    "canonicalKey": "ebay",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/comps/ebay"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/extensions.js:263",
+        "route": "/comps/ebay",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Expiration Optimize",
+    "canonicalKey": "expiration optimize",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/expiration-optimize"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:1082",
+        "route": "/expiration-optimize",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Extend",
+    "canonicalKey": "extend",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/extend"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/loans.js:208",
+        "route": "/:id/extend",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Firearms",
+    "canonicalKey": "firearm",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Firearms",
+      "/firearms"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:82",
+        "route": "/firearms",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:36",
+        "route": "/firearms",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Firearms.jsx",
+        "route": "/Firearms",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Forfeit",
+    "canonicalKey": "forfeit",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/forfeit"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/loans.js:288",
+        "route": "/:id/forfeit",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Frontend Has13 Themed Pages Buyermatch Materialva Page",
+    "canonicalKey": "buyermatch frontend has13 materialva pages themed",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/FrontendHas13ThemedPagesBuyermatchMaterialvaPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/FrontendHas13ThemedPagesBuyermatchMaterialvaPage.jsx",
+        "route": "/FrontendHas13ThemedPagesBuyermatchMaterialvaPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap Auctions Without Auction",
+    "canonicalKey": "auction auctions gap without",
+    "aliases": [
+      "Gap Auctions Without Auction Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAuctionsWithoutAuctionPage",
+      "/gap-auctions-without-auction"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:99",
+        "route": "/gap-auctions-without-auction",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:51",
+        "route": "/gap-auctions-without-auction",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapAuctionsWithoutAuctionPage.jsx",
+        "route": "/GapAuctionsWithoutAuctionPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap Cash",
+    "canonicalKey": "cash gap",
+    "aliases": [
+      "Gap Cash Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapCashPage",
+      "/gap-cash"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:101",
+        "route": "/gap-cash",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:53",
+        "route": "/gap-cash",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapCashPage.jsx",
+        "route": "/GapCashPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap Customers Without Customer",
+    "canonicalKey": "customer customers gap without",
+    "aliases": [
+      "Gap Customers Without Customer Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapCustomersWithoutCustomerPage",
+      "/gap-customers-without-customer"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer",
+      "AIPressureWashingExteriorCleaning"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/commercial-cleaning-operations"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/App.js:200",
+        "route": "/gap-customers-without-customer",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/pages/GapCustomersWithoutCustomerPage.js",
+        "route": "/GapCustomersWithoutCustomerPage",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:102",
+        "route": "/gap-customers-without-customer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:54",
+        "route": "/gap-customers-without-customer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapCustomersWithoutCustomerPage.jsx",
+        "route": "/GapCustomersWithoutCustomerPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap Hold",
+    "canonicalKey": "gap hold",
+    "aliases": [
+      "Gap Hold Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapHoldPage",
+      "/gap-hold"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:100",
+        "route": "/gap-hold",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:52",
+        "route": "/gap-hold",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapHoldPage.jsx",
+        "route": "/GapHoldPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap Limited Atf Firearms Tracking Integration Some Int",
+    "canonicalKey": "atf firearms gap int integration limited some tracking",
+    "aliases": [
+      "Gap Limited Atf Firearms Tracking Integration Some Int Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapLimitedAtfFirearmsTrackingIntegrationSomeIntPage",
+      "/gap-limited-atf-firearms-tracking-integration-some-int"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:104",
+        "route": "/gap-limited-atf-firearms-tracking-integration-some-int",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:56",
+        "route": "/gap-limited-atf-firearms-tracking-integration-some-int",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapLimitedAtfFirearmsTrackingIntegrationSomeIntPage.jsx",
+        "route": "/GapLimitedAtfFirearmsTrackingIntegrationSomeIntPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap Limited Payment Processor Integration Only A Stub Integrations",
+    "canonicalKey": "a gap integration limited only payment processor stub",
+    "aliases": [
+      "Gap Limited Payment Processor Integration Only A Stub"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapLimitedPaymentProcessorIntegrationOnlyAStub",
+      "/gap-limited-payment-processor-integration-only-a-stub-integrations"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapLimitedPaymentProcessorIntegrationOnlyAStub.jsx",
+        "route": "/GapLimitedPaymentProcessorIntegrationOnlyAStub",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:92",
+        "route": "/gap-limited-payment-processor-integration-only-a-stub-integrations",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No AI Driven Route Optimization",
+    "canonicalKey": "ai driven gap no optimization route",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoAiDrivenRouteOptimization",
+      "/gap-no-ai-driven-route-optimization"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:88",
+        "route": "/gap-no-ai-driven-route-optimization",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoAiDrivenRouteOptimization.jsx",
+        "route": "/GapNoAiDrivenRouteOptimization",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Audit Trail Dedicated Module Grep Showed 0 Audi",
+    "canonicalKey": "0 audi audit dedicated gap grep no showed trail",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-no-audit-trail-dedicated-module-grep-showed-0-audi"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:107",
+        "route": "/gap-no-audit-trail-dedicated-module-grep-showed-0-audi",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:59",
+        "route": "/gap-no-audit-trail-dedicated-module-grep-showed-0-audi",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Audit Trail Dedicated Module Grep Showed0 Audi Page",
+    "canonicalKey": "audi audit dedicated gap grep no showed0 trail",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoAuditTrailDedicatedModuleGrepShowed0AudiPage"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapNoAuditTrailDedicatedModuleGrepShowed0AudiPage.jsx",
+        "route": "/GapNoAuditTrailDedicatedModuleGrepShowed0AudiPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Cashless Payment Tracking",
+    "canonicalKey": "cashless gap no payment tracking",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoCashlessPaymentTracking",
+      "/gap-no-cashless-payment-tracking"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:93",
+        "route": "/gap-no-cashless-payment-tracking",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoCashlessPaymentTracking.jsx",
+        "route": "/GapNoCashlessPaymentTracking",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Customer Id Verification System Age Address For",
+    "canonicalKey": "address age customer for gap id no verification",
+    "aliases": [
+      "Gap No Customer Id Verification System Age Address For Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoCustomerIdVerificationSystemAgeAddressForPage",
+      "/gap-no-customer-id-verification-system-age-address-for"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:105",
+        "route": "/gap-no-customer-id-verification-system-age-address-for",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:57",
+        "route": "/gap-no-customer-id-verification-system-age-address-for",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapNoCustomerIdVerificationSystemAgeAddressForPage.jsx",
+        "route": "/GapNoCustomerIdVerificationSystemAgeAddressForPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Demand Forecasting AI",
+    "canonicalKey": "ai demand forecasting gap no",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoDemandForecastingAi",
+      "/gap-no-demand-forecasting-ai"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:87",
+        "route": "/gap-no-demand-forecasting-ai",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoDemandForecastingAi.jsx",
+        "route": "/GapNoDemandForecastingAi",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Dynamic Pricing AI",
+    "canonicalKey": "ai dynamic gap no pricing",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoDynamicPricingAi",
+      "/gap-no-dynamic-pricing-ai"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:89",
+        "route": "/gap-no-dynamic-pricing-ai",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoDynamicPricingAi.jsx",
+        "route": "/GapNoDynamicPricingAi",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Integration With Ncic Stolen Goods Databases Fb",
+    "canonicalKey": "databases fb gap goods integration ncic no stolen with",
+    "aliases": [
+      "Gap No Integration With Ncic Stolen Goods Databases Fb Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoIntegrationWithNcicStolenGoodsDatabasesFbPage",
+      "/gap-no-integration-with-ncic-stolen-goods-databases-fb"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:103",
+        "route": "/gap-no-integration-with-ncic-stolen-goods-databases-fb",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:55",
+        "route": "/gap-no-integration-with-ncic-stolen-goods-databases-fb",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapNoIntegrationWithNcicStolenGoodsDatabasesFbPage.jsx",
+        "route": "/GapNoIntegrationWithNcicStolenGoodsDatabasesFbPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Mobile App For Showroom Floor Staff",
+    "canonicalKey": "floor for gap mobile no showroom staff",
+    "aliases": [
+      "Gap No Mobile App For Showroom Floor Staff Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoMobileAppForShowroomFloorStaffPage",
+      "/gap-no-mobile-app-for-showroom-floor-staff"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:109",
+        "route": "/gap-no-mobile-app-for-showroom-floor-staff",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:61",
+        "route": "/gap-no-mobile-app-for-showroom-floor-staff",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapNoMobileAppForShowroomFloorStaffPage.jsx",
+        "route": "/GapNoMobileAppForShowroomFloorStaffPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Multi",
+    "canonicalKey": "gap multi no",
+    "aliases": [
+      "Gap No Multi Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoMultiPage",
+      "/gap-no-multi"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:106",
+        "route": "/gap-no-multi",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:58",
+        "route": "/gap-no-multi",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapNoMultiPage.jsx",
+        "route": "/GapNoMultiPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Multi Tenant Operator Separation",
+    "canonicalKey": "gap multi no operator separation tenant",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoMultiTenantOperatorSeparation",
+      "/gap-no-multi-tenant-operator-separation"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:97",
+        "route": "/gap-no-multi-tenant-operator-separation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoMultiTenantOperatorSeparation.jsx",
+        "route": "/GapNoMultiTenantOperatorSeparation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Notifications Subsystem Alerts Only",
+    "canonicalKey": "alerts gap no notifications only subsystem",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoNotificationsSubsystemAlertsOnly",
+      "/gap-no-notifications-subsystem-alerts-only"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:96",
+        "route": "/gap-no-notifications-subsystem-alerts-only",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoNotificationsSubsystemAlertsOnly.jsx",
+        "route": "/GapNoNotificationsSubsystemAlertsOnly",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Predictive Maintenance ML",
+    "canonicalKey": "gap maintenance ml no predictive",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoPredictiveMaintenanceMl",
+      "/gap-no-predictive-maintenance-ml"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:90",
+        "route": "/gap-no-predictive-maintenance-ml",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoPredictiveMaintenanceMl.jsx",
+        "route": "/GapNoPredictiveMaintenanceMl",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Real Time Gps Location Tracking For",
+    "canonicalKey": "for gap gps location no real time tracking",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoRealTimeGpsLocationTrackingFor"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoRealTimeGpsLocationTrackingFor.jsx",
+        "route": "/GapNoRealTimeGpsLocationTrackingFor",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Real Time Gps Location Tracking For The Fleet",
+    "canonicalKey": "fleet for gap gps location no real the time tracking",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/gap-no-real-time-gps-location-tracking-for-the-fleet"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:95",
+        "route": "/gap-no-real-time-gps-location-tracking-for-the-fleet",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Supplier Integration For Auto Ordering",
+    "canonicalKey": "auto for gap integration no ordering supplier",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoSupplierIntegrationForAutoOrdering",
+      "/gap-no-supplier-integration-for-auto-ordering"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:94",
+        "route": "/gap-no-supplier-integration-for-auto-ordering",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoSupplierIntegrationForAutoOrdering.jsx",
+        "route": "/GapNoSupplierIntegrationForAutoOrdering",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Theft Anomaly Detection AI",
+    "canonicalKey": "ai anomaly detection gap no theft",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoTheftAnomalyDetectionAi",
+      "/gap-no-theft-anomaly-detection-ai"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:91",
+        "route": "/gap-no-theft-anomaly-detection-ai",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/GapNoTheftAnomalyDetectionAi.jsx",
+        "route": "/GapNoTheftAnomalyDetectionAi",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Gap No Webhooks For Stolen",
+    "canonicalKey": "for gap no stolen webhooks",
+    "aliases": [
+      "Gap No Webhooks For Stolen Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapNoWebhooksForStolenPage",
+      "/gap-no-webhooks-for-stolen"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:108",
+        "route": "/gap-no-webhooks-for-stolen",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:60",
+        "route": "/gap-no-webhooks-for-stolen",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/GapNoWebhooksForStolenPage.jsx",
+        "route": "/GapNoWebhooksForStolenPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Generate Expiring",
+    "canonicalKey": "expiring generate",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/generate-expiring"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/notifications.js:6",
+        "route": "/generate-expiring",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Hold Periods",
+    "canonicalKey": "hold period",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/HoldPeriods",
+      "/hold-periods"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:80",
+        "route": "/hold-periods",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:34",
+        "route": "/hold-periods",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/HoldPeriods.jsx",
+        "route": "/HoldPeriods",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Impact Report Pdf",
+    "canonicalKey": "impact pdf report",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/impact-report-pdf"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/customViews.js:134",
+        "route": "/impact-report-pdf",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Initiate",
+    "canonicalKey": "initiate",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/idv/initiate"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/extensions.js:151",
+        "route": "/idv/initiate",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Inventory Value",
+    "canonicalKey": "inventory value",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/inventory-value"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/reports.js:223",
+        "route": "/inventory-value",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Layaway",
+    "canonicalKey": "layaway",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Layaway",
+      "/layaway"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:79",
+        "route": "/layaway",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:33",
+        "route": "/layaway",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Layaway.jsx",
+        "route": "/Layaway",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Listing Category Heatmap",
+    "canonicalKey": "category heatmap listing",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/listing-category-heatmap"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/customViews.js:110",
+        "route": "/listing-category-heatmap",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Listing Optimizer",
+    "canonicalKey": "listing optimizer",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/ListingOptimizer",
+      "/listing-optimizer",
+      "/tools/listing-optimizer"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:122",
+        "route": "/listing-optimizer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:86",
+        "route": "/tools/listing-optimizer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/ListingOptimizer.jsx",
+        "route": "/ListingOptimizer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:4",
+        "route": "/tools/listing-optimizer",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Loan Recommendation",
+    "canonicalKey": "loan recommendation",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/loan-recommendation"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:884",
+        "route": "/loan-recommendation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Loans",
+    "canonicalKey": "loan",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Loans",
+      "/loans"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:77",
+        "route": "/loans",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:31",
+        "route": "/loans",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Loans.jsx",
+        "route": "/Loans",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Location Tracking",
+    "canonicalKey": "location tracking",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/location-tracking"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/ai.js:194",
+        "route": "/location-tracking",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Machine Locations",
+    "canonicalKey": "location machine",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/machine-locations"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/customViews.js:35",
+        "route": "/machine-locations",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Machines",
+    "canonicalKey": "machine",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/:id/machines",
+      "/Machines",
+      "/machines",
+      "machines"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager",
+      "laundryServices"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/laundry-services"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/locations.js:126",
+        "route": "/:id/machines",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/reports.js:180",
+        "route": "/machines",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "laundryServices",
+        "path": "frontend/src/App.jsx:84",
+        "route": "machines",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "laundryServices",
+        "path": "frontend/src/pages/Machines.jsx",
+        "route": "/Machines",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:62",
+        "route": "machines",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:7",
+        "route": "/machines",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Dashboard.jsx:6",
+        "route": "/machines",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Machines.jsx",
+        "route": "/Machines",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Maintenance",
+    "canonicalKey": "maintenance",
+    "aliases": [
+      "Maintenance Page"
+    ],
+    "kinds": [
+      "api",
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/:id/maintenance",
+      "/Maintenance",
+      "/MaintenancePage",
+      "/features/Maintenance",
+      "/maintenance",
+      "maintenance"
+    ],
+    "sourceProjects": [
+      "AICommercialKitchenEquipmentMaintenance",
+      "AIGolfCourseOperationsManager",
+      "AIHotelRevenueManager",
+      "AIPressureWashingExteriorCleaning",
+      "AIRVParkCampgroundManager",
+      "AIVendingMachineNetworkManager",
+      "laundryServices"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/cemetery-memorial-park-manager",
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/classifytravelersecurity",
+      "retail-commerce-consumer/commercial-cleaning-operations",
+      "retail-commerce-consumer/food-bank-pantry-manager",
+      "retail-commerce-consumer/funeral-home-operations-manager",
+      "retail-commerce-consumer/laundry-services"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/machines.js:285",
+        "route": "/:id/maintenance",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/App.js:164",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/pages/Dashboard.js:18",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/pages/features/Maintenance.js",
+        "route": "/features/Maintenance",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIRVParkCampgroundManager",
+        "path": "frontend/src/App.jsx:94",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIRVParkCampgroundManager",
+        "path": "frontend/src/pages/Dashboard.jsx:26",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIRVParkCampgroundManager",
+        "path": "frontend/src/pages/Dashboard.jsx:79",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIRVParkCampgroundManager",
+        "path": "frontend/src/pages/Maintenance.jsx",
+        "route": "/Maintenance",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGolfCourseOperationsManager",
+        "path": "client/src/pages/features/index.js:194",
+        "route": "maintenance",
+        "originApp": "retail-commerce-consumer/funeral-home-operations-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:71",
+        "route": "maintenance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:16",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Dashboard.jsx:15",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Maintenance.jsx",
+        "route": "/Maintenance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "client/src/components/Sidebar.jsx:44",
+        "route": "",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "client/src/App.jsx:182",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "client/src/pages/MaintenancePage.jsx",
+        "route": "/MaintenancePage",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICommercialKitchenEquipmentMaintenance",
+        "path": "frontend/src/App.jsx:74",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICommercialKitchenEquipmentMaintenance",
+        "path": "frontend/src/components/Layout.jsx:28",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICommercialKitchenEquipmentMaintenance",
+        "path": "frontend/src/pages/Dashboard.jsx:234",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICommercialKitchenEquipmentMaintenance",
+        "path": "frontend/src/pages/MaintenancePage.jsx",
+        "route": "/MaintenancePage",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      }
+    ]
+  },
+  {
+    "name": "Market Price",
+    "canonicalKey": "market price",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/market-price"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:813",
+        "route": "/market-price",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Material Flow Sankey",
+    "canonicalKey": "flow material sankey",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/material-flow-sankey"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/customViews.js:68",
+        "route": "/material-flow-sankey",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Material Passport Ledger",
+    "canonicalKey": "ledger material passport",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/MaterialPassportLedger",
+      "/material-passport-ledger"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:83",
+        "route": "/material-passport-ledger",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/MaterialPassportLedger.jsx",
+        "route": "/MaterialPassportLedger",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Material Valuation",
+    "canonicalKey": "material valuation",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/MaterialValuation",
+      "/material-valuation",
+      "/tools/material-valuation"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:104",
+        "route": "/material-valuation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:85",
+        "route": "/tools/material-valuation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/MaterialValuation.jsx",
+        "route": "/MaterialValuation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:3",
+        "route": "/tools/material-valuation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Negotiation Tips",
+    "canonicalKey": "negotiation tips",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/negotiation-tips"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:434",
+        "route": "/negotiation-tips",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "No AI Model Wiring Confirmed Beyond The Single AI Page",
+    "canonicalKey": "ai beyond confirmed model no single the wiring",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoAiModelWiringConfirmedBeyondTheSingleAiPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/NoAiModelWiringConfirmedBeyondTheSingleAiPage.jsx",
+        "route": "/NoAiModelWiringConfirmedBeyondTheSingleAiPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "No Backend Persistence For Any Feature Page Beyond Page",
+    "canonicalKey": "any backend beyond for no persistence",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoBackendPersistenceForAnyFeaturePageBeyondPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/NoBackendPersistenceForAnyFeaturePageBeyondPage.jsx",
+        "route": "/NoBackendPersistenceForAnyFeaturePageBeyondPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "No Environmental Impact Reporting Persistence Page",
+    "canonicalKey": "environmental impact no persistence reporting",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoEnvironmentalImpactReportingPersistencePage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/NoEnvironmentalImpactReportingPersistencePage.jsx",
+        "route": "/NoEnvironmentalImpactReportingPersistencePage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "No Marketplace Listings Or Seller Buyer Crud Backe Page",
+    "canonicalKey": "backe buyer crud listings marketplace no or seller",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoMarketplaceListingsOrSellerBuyerCrudBackePage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/NoMarketplaceListingsOrSellerBuyerCrudBackePage.jsx",
+        "route": "/NoMarketplaceListingsOrSellerBuyerCrudBackePage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "No Notification System Or Webhooks Page",
+    "canonicalKey": "no notification or webhooks",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoNotificationSystemOrWebhooksPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/NoNotificationSystemOrWebhooksPage.jsx",
+        "route": "/NoNotificationSystemOrWebhooksPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "No Payment Processing And Escrow Page",
+    "canonicalKey": "and escrow no payment processing",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoPaymentProcessingAndEscrowPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/NoPaymentProcessingAndEscrowPage.jsx",
+        "route": "/NoPaymentProcessingAndEscrowPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "No Review And Trust Score System Page",
+    "canonicalKey": "and no review score trust",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoReviewAndTrustScoreSystemPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/NoReviewAndTrustScoreSystemPage.jsx",
+        "route": "/NoReviewAndTrustScoreSystemPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "No Shipping Logistics Integration Page",
+    "canonicalKey": "integration logistics no shipping",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/NoShippingLogisticsIntegrationPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/NoShippingLogisticsIntegrationPage.jsx",
+        "route": "/NoShippingLogisticsIntegrationPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Outreach",
+    "canonicalKey": "outreach",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/outreach"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/extensions.js:254",
+        "route": "/outreach",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Payment Ncr",
+    "canonicalKey": "ncr payment",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/payment-ncr"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/ai.js:142",
+        "route": "/payment-ncr",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Payment Square",
+    "canonicalKey": "payment square",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/payment-square"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/ai.js:117",
+        "route": "/payment-square",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Planograms",
+    "canonicalKey": "planogram",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Planograms",
+      "/planograms",
+      "planograms"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:65",
+        "route": "planograms",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:10",
+        "route": "/planograms",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Dashboard.jsx:9",
+        "route": "/planograms",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Planograms.jsx",
+        "route": "/Planograms",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Police Reports",
+    "canonicalKey": "police report",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/PoliceReports",
+      "/police-reports"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:83",
+        "route": "/police-reports",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:37",
+        "route": "/police-reports",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/PoliceReports.jsx",
+        "route": "/PoliceReports",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Precious Metals",
+    "canonicalKey": "metal precious",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/PreciousMetals",
+      "/precious-metals"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:81",
+        "route": "/precious-metals",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:35",
+        "route": "/precious-metals",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/PreciousMetals.jsx",
+        "route": "/PreciousMetals",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Predictive Maintenance",
+    "canonicalKey": "maintenance predictive",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/PredictiveMaintenance",
+      "/ai/predictive-maintenance",
+      "/dashboard/ai/predictive-maintenance",
+      "/predictive-maintenance",
+      "ai/predictive-maintenance"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager",
+      "homeservices",
+      "pestControl",
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/local-service-directory",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "homeservices",
+        "path": "src/app/dashboard/ai/predictive-maintenance/page.tsx",
+        "route": "/dashboard/ai/predictive-maintenance",
+        "originApp": "retail-commerce-consumer/local-service-directory"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/aiExtras.js:88",
+        "route": "/predictive-maintenance",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/ai/predictive-maintenance/page.tsx",
+        "route": "/dashboard/ai/predictive-maintenance",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/ai.js:41",
+        "route": "/predictive-maintenance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:74",
+        "route": "ai/predictive-maintenance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:19",
+        "route": "/ai/predictive-maintenance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/PredictiveMaintenance.jsx",
+        "route": "/PredictiveMaintenance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Predictive Maintenance V2",
+    "canonicalKey": "maintenance predictive v2",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/PredictiveMaintenanceV2"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/PredictiveMaintenanceV2.jsx",
+        "route": "/PredictiveMaintenanceV2",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Pricing Strategy",
+    "canonicalKey": "pricing strategy",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/PricingStrategy",
+      "/pricing-strategy",
+      "/tools/pricing-strategy"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:202",
+        "route": "/pricing-strategy",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:90",
+        "route": "/tools/pricing-strategy",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/PricingStrategy.jsx",
+        "route": "/PricingStrategy",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:8",
+        "route": "/tools/pricing-strategy",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Profit Margins",
+    "canonicalKey": "margin profit",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/profit-margins"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/reports.js:6",
+        "route": "/profit-margins",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Rag Over Creator Tutorials And Circular Economy Gu Page",
+    "canonicalKey": "and circular creator economy gu over rag tutorials",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/RagOverCreatorTutorialsAndCircularEconomyGuPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/RagOverCreatorTutorialsAndCircularEconomyGuPage.jsx",
+        "route": "/RagOverCreatorTutorialsAndCircularEconomyGuPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Real Time Impact Stream Showing Tons Diverted And Page",
+    "canonicalKey": "and diverted impact real showing stream time tons",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/RealTimeImpactStreamShowingTonsDivertedAndPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/RealTimeImpactStreamShowingTonsDivertedAndPage.jsx",
+        "route": "/RealTimeImpactStreamShowingTonsDivertedAndPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Receipts",
+    "canonicalKey": "receipt",
+    "aliases": [
+      "Receipt"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/Receipts",
+      "/receipt",
+      "/receipts"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer",
+      "laundryServices",
+      "pos"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/inventory-forecasting",
+      "retail-commerce-consumer/laundry-services"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/payments.js:264",
+        "route": "/receipt",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pos",
+        "path": "src/routes/payments.ts:62",
+        "route": "/receipt",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:85",
+        "route": "/receipts",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:39",
+        "route": "/receipts",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Receipts.jsx",
+        "route": "/Receipts",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Record",
+    "canonicalKey": "record",
+    "aliases": [
+      "Records"
+    ],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/atf/record",
+      "/atf/records",
+      "/records"
+    ],
+    "sourceProjects": [
+      "AICemeteryMemorialParkManager",
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/cemetery-memorial-park-manager",
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICemeteryMemorialParkManager",
+        "path": "server/routes/dataTransfer.js:101",
+        "route": "/records",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/extensions.js:132",
+        "route": "/atf/record",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/extensions.js:145",
+        "route": "/atf/records",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Redeem",
+    "canonicalKey": "redeem",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/redeem"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/loans.js:247",
+        "route": "/:id/redeem",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Regulatory Compliance",
+    "canonicalKey": "compliance regulatory",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/regulatory-compliance"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/reports.js:116",
+        "route": "/regulatory-compliance",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Regulatory Report",
+    "canonicalKey": "regulatory report",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/regulatory-report"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:369",
+        "route": "/regulatory-report",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Repair Or Resell",
+    "canonicalKey": "or repair resell",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/RepairOrResell",
+      "/repair-or-resell",
+      "/tools/repair-or-resell"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:183",
+        "route": "/repair-or-resell",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:89",
+        "route": "/tools/repair-or-resell",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/RepairOrResell.jsx",
+        "route": "/RepairOrResell",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:7",
+        "route": "/tools/repair-or-resell",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Replenishment",
+    "canonicalKey": "replenishment",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/ai/replenishment"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/inventory.js:77",
+        "route": "/ai/replenishment",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Restock Route",
+    "canonicalKey": "restock route",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/restock-route"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/customViews.js:297",
+        "route": "/restock-route",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Restock Slip",
+    "canonicalKey": "restock slip",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/restock-slip"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/customViews.js:370",
+        "route": "/restock-slip",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Risk Score",
+    "canonicalKey": "risk score",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/risk-score"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:216",
+        "route": "/risk-score",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Route Map",
+    "canonicalKey": "map route",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/RouteMap"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/RouteMap.jsx",
+        "route": "/RouteMap",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Route Optimization",
+    "canonicalKey": "optimization route",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/RouteOptimization",
+      "/ai/route-optimization",
+      "/docs/scheduling/route-optimization",
+      "/route-optimization",
+      "ai/route-optimization"
+    ],
+    "sourceProjects": [
+      "AICommercialCleaningOperations",
+      "AIVendingMachineNetworkManager",
+      "ai-food-flow-order",
+      "homeservices"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/commercial-cleaning-operations",
+      "retail-commerce-consumer/food-flow-order",
+      "retail-commerce-consumer/local-service-directory"
+    ],
+    "evidence": [
+      {
+        "kind": "navigation",
+        "sourceProject": "AICommercialCleaningOperations",
+        "path": "frontend/src/components/Navbar.js:16",
+        "route": "",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "homeservices",
+        "path": "src/app/docs/scheduling/route-optimization/page.tsx",
+        "route": "/docs/scheduling/route-optimization",
+        "originApp": "retail-commerce-consumer/local-service-directory"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/ai.js:56",
+        "route": "/route-optimization",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:75",
+        "route": "ai/route-optimization",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:20",
+        "route": "/ai/route-optimization",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/RouteOptimization.jsx",
+        "route": "/RouteOptimization",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-food-flow-order",
+        "path": "server/src/routes/ai.ts:166",
+        "route": "/route-optimization",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      }
+    ]
+  },
+  {
+    "name": "Sales",
+    "canonicalKey": "sale",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/Sales",
+      "/sales",
+      "/truck/:truckId/sales",
+      "sales"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager",
+      "footTruck",
+      "pos"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/food-flow-order",
+      "retail-commerce-consumer/inventory-forecasting"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "pos",
+        "path": "src/routes/reports.ts:13",
+        "route": "/sales",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:69",
+        "route": "sales",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:14",
+        "route": "/sales",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Dashboard.jsx:13",
+        "route": "/sales",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Sales.jsx",
+        "route": "/Sales",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/financial.js:15",
+        "route": "/truck/:truckId/sales",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/financial.js:43",
+        "route": "/sales",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      }
+    ]
+  },
+  {
+    "name": "Sales By Machine",
+    "canonicalKey": "by machine sales",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/sales-by-machine"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/customViews.js:80",
+        "route": "/sales-by-machine",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Seller Coach",
+    "canonicalKey": "coach seller",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/SellerCoach",
+      "/seller-coach",
+      "/tools/seller-coach"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:255",
+        "route": "/seller-coach",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:93",
+        "route": "/tools/seller-coach",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/SellerCoach.jsx",
+        "route": "/SellerCoach",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:11",
+        "route": "/tools/seller-coach",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Spot Price",
+    "canonicalKey": "price spot",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/spot-price"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/precious-metals.js:11",
+        "route": "/spot-price",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Sustainability Verify",
+    "canonicalKey": "sustainability verify",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/SustainabilityVerify",
+      "/sustainability-verify",
+      "/tools/sustainability-verify"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:238",
+        "route": "/sustainability-verify",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:92",
+        "route": "/tools/sustainability-verify",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/SustainabilityVerify.jsx",
+        "route": "/SustainabilityVerify",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:10",
+        "route": "/tools/sustainability-verify",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Telemetry",
+    "canonicalKey": "telemetry",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/Telemetry"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Telemetry.jsx",
+        "route": "/Telemetry",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Theft Detection",
+    "canonicalKey": "detection theft",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/theft-detection"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:1135",
+        "route": "/theft-detection",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Trend Forecast",
+    "canonicalKey": "forecast trend",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/TrendForecast",
+      "/tools/trend-forecast",
+      "/trend-forecast"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace",
+      "AIFashionDesigner",
+      "AIPersonalStylist"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/pricing-optimizer"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPersonalStylist",
+        "path": "backend/routes/aiAdvanced.js:343",
+        "route": "/trend-forecast",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:221",
+        "route": "/trend-forecast",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:91",
+        "route": "/tools/trend-forecast",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/TrendForecast.jsx",
+        "route": "/TrendForecast",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:9",
+        "route": "/tools/trend-forecast",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFashionDesigner",
+        "path": "backend/routes/ai.js:42",
+        "route": "/trend-forecast",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      }
+    ]
+  },
+  {
+    "name": "Upcycle Idea",
+    "canonicalKey": "idea upcycle",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/UpcycleIdea",
+      "/tools/upcycle-idea",
+      "/upcycle-idea"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/ai.js:86",
+        "route": "/upcycle-idea",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:84",
+        "route": "/tools/upcycle-idea",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/UpcycleIdea.jsx",
+        "route": "/UpcycleIdea",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/tools.js:2",
+        "route": "/tools/upcycle-idea",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Valuate",
+    "canonicalKey": "valuate",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/valuate"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:94",
+        "route": "/valuate",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "White Label Marketplace For Municipalities Running Page",
+    "canonicalKey": "for label marketplace municipalities running white",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/WhiteLabelMarketplaceForMunicipalitiesRunningPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/WhiteLabelMarketplaceForMunicipalitiesRunningPage.jsx",
+        "route": "/WhiteLabelMarketplaceForMunicipalitiesRunningPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  }
+]

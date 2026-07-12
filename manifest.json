@@ -1,0 +1,29 @@
+{
+  "id": "circular-economy-upcycling-marketplace",
+  "title": "Circular Economy Upcycling Marketplace App",
+  "industry": "Retail, Commerce & Consumer",
+  "industryId": "retail-commerce-consumer",
+  "specialization": "Circular Economy Upcycling Marketplace",
+  "sourcePlatformGroup": "retail-ecommerce-platform",
+  "sources": [
+    "AICircularEconomyUpcyclingMarketplace",
+    "AIPawnShopSecondhandDealer",
+    "AIVendingMachineNetworkManager"
+  ],
+  "featureCount": 123,
+  "candidateFeatureCount": 204,
+  "eliminatedSimilarFeatures": 81,
+  "evidenceCount": 299,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 1,
+    "seededTables": 19,
+    "seededRows": 306
+  },
+  "visibleFeatureCount": 18,
+  "featureVisibilityMode": "seeded-or-ai"
+}
