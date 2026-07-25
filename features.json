@@ -1,5 +1,31 @@
 [
   {
+    "name": "Agentic Upcycler That Walks Users From Waste Photo Page",
+    "canonicalKey": "agentic from photo that upcycler user walk waste",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/AgenticUpcyclerThatWalksUsersFromWastePhotoPage"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/pages/AgenticUpcyclerThatWalksUsersFromWastePhotoPage.jsx",
+        "route": "/AgenticUpcyclerThatWalksUsersFromWastePhotoPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
     "name": "AI Predictive",
     "canonicalKey": "ai predictive",
     "aliases": [
@@ -79,41 +105,18 @@
     ]
   },
   {
-    "name": "Agentic Upcycler That Walks Users From Waste Photo Page",
-    "canonicalKey": "agentic from photo that upcycler users walks waste",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/AgenticUpcyclerThatWalksUsersFromWastePhotoPage"
-    ],
-    "sourceProjects": [
-      "AICircularEconomyUpcyclingMarketplace"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
-        "path": "frontend/src/pages/AgenticUpcyclerThatWalksUsersFromWastePhotoPage.jsx",
-        "route": "/AgenticUpcyclerThatWalksUsersFromWastePhotoPage",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      }
-    ]
-  },
-  {
     "name": "Alerts",
     "canonicalKey": "alert",
-    "aliases": [],
+    "aliases": [
+      "Alerts Page"
+    ],
     "kinds": [
       "api",
       "page"
     ],
     "routes": [
       "/Alerts",
+      "/AlertsPage",
       "/alerts",
       "/api/alerts",
       "/api/inventory/alerts",
@@ -141,7 +144,7 @@
       {
         "kind": "api",
         "sourceProject": "AIFuneralHomeOperationsManager",
-        "path": "server/index.js:721",
+        "path": "server/index.js:705",
         "route": "/api/alerts",
         "originApp": "retail-commerce-consumer/funeral-home-operations-manager"
       },
@@ -182,36 +185,15 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIBakeryProductionManager",
-        "path": "backend/server.js:285",
-        "route": "/api/inventory/alerts",
-        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIBreweryCraftBeverageOps",
-        "path": "frontend/src/App.jsx:65",
+        "sourceProject": "AIClassifytravelersecurity",
+        "path": "backend/routes/geofence.js:208",
         "route": "/alerts",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "footTruck",
-        "path": "backend/src/routes/inventory.js:238",
-        "route": "/truck/:truckId/alerts",
-        "originApp": "retail-commerce-consumer/food-flow-order"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "footTruck",
-        "path": "backend/src/routes/permits.js:190",
-        "route": "/truck/:truckId/alerts",
-        "originApp": "retail-commerce-consumer/food-flow-order"
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
       },
       {
         "kind": "api",
         "sourceProject": "AIClassifytravelersecurity",
-        "path": "backend/routes/geofence.js:208",
+        "path": "backend/routes/governedScreening.js:9",
         "route": "/alerts",
         "originApp": "retail-commerce-consumer/classifytravelersecurity"
       },
@@ -235,6 +217,41 @@
         "path": "frontend/src/pages/Alerts.jsx",
         "route": "/Alerts",
         "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIBakeryProductionManager",
+        "path": "backend/server.js:286",
+        "route": "/api/inventory/alerts",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIBreweryCraftBeverageOps",
+        "path": "frontend/src/App.jsx:64",
+        "route": "/alerts",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/inventory.js:322",
+        "route": "/truck/:truckId/alerts",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/permits.js:189",
+        "route": "/truck/:truckId/alerts",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIBreweryCraftBeverageOps",
+        "path": "frontend/src/pages/AlertsPage.jsx",
+        "route": "/AlertsPage",
+        "originApp": "retail-commerce-consumer/food-flow-order"
       }
     ]
   },
@@ -263,13 +280,6 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIInventoryForecasting",
-        "path": "backend/src/routes/ai.js:235",
-        "route": "/anomaly-detection",
-        "originApp": "retail-commerce-consumer/inventory-forecasting"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIVendingMachineNetworkManager",
         "path": "backend/src/routes/ai.js:102",
         "route": "/anomaly-detection",
@@ -295,6 +305,13 @@
         "path": "frontend/src/pages/AnomalyDetection.jsx",
         "route": "/AnomalyDetection",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIInventoryForecasting",
+        "path": "backend/src/routes/ai.js:235",
+        "route": "/anomaly-detection",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
       }
     ]
   },
@@ -327,13 +344,16 @@
   {
     "name": "Auctions",
     "canonicalKey": "auction",
-    "aliases": [],
+    "aliases": [
+      "Auctions Page"
+    ],
     "kinds": [
       "api",
       "page"
     ],
     "routes": [
       "/Auctions",
+      "/AuctionsPage",
       "/auctions"
     ],
     "sourceProjects": [
@@ -345,6 +365,27 @@
       "retail-commerce-consumer/marketplace-builder-platform"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:86",
+        "route": "/auctions",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:40",
+        "route": "/auctions",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Auctions.jsx",
+        "route": "/Auctions",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
       {
         "kind": "api",
         "sourceProject": "AIAuctionHousePlatform",
@@ -368,24 +409,10 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "client/src/App.jsx:86",
-        "route": "/auctions",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "client/src/components/Layout.jsx:40",
-        "route": "/auctions",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "client/src/pages/Auctions.jsx",
-        "route": "/Auctions",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "sourceProject": "AIAuctionHousePlatform",
+        "path": "frontend/src/pages/AuctionsPage.js",
+        "route": "/AuctionsPage",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
       }
     ]
   },
@@ -606,6 +633,49 @@
     ]
   },
   {
+    "name": "Cf Agentic Valuation",
+    "canonicalKey": "agentic cf valuation",
+    "aliases": [
+      "Cf Agentic Valuation Page"
+    ],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/CFAgenticValuationPage",
+      "/cf-agentic-valuation"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:94",
+        "route": "/cf-agentic-valuation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:46",
+        "route": "/cf-agentic-valuation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/CFAgenticValuationPage.jsx",
+        "route": "/CFAgenticValuationPage",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
     "name": "Cf AI Demand Forecaster By Machine Location Time",
     "canonicalKey": "ai by cf demand forecaster location machine time",
     "aliases": [],
@@ -653,49 +723,6 @@
         "sourceProject": "AIVendingMachineNetworkManager",
         "path": "frontend/src/App.jsx:81",
         "route": "/cf-ai-demand-forecaster-by-machine-location-time-for",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      }
-    ]
-  },
-  {
-    "name": "Cf Agentic Valuation",
-    "canonicalKey": "agentic cf valuation",
-    "aliases": [
-      "Cf Agentic Valuation Page"
-    ],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CFAgenticValuationPage",
-      "/cf-agentic-valuation"
-    ],
-    "sourceProjects": [
-      "AIPawnShopSecondhandDealer"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "client/src/App.jsx:94",
-        "route": "/cf-agentic-valuation",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "client/src/components/Layout.jsx:46",
-        "route": "/cf-agentic-valuation",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "client/src/pages/CFAgenticValuationPage.jsx",
-        "route": "/CFAgenticValuationPage",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       }
     ]
@@ -822,7 +849,7 @@
   },
   {
     "name": "Cf Dynamic Pricing Recommendations By Demand Inventory Seasonality",
-    "canonicalKey": "by cf demand dynamic inventory pricing recommendations seasonality",
+    "canonicalKey": "by cf demand dynamic inventory pricing recommendation seasonality",
     "aliases": [],
     "kinds": [
       "page"
@@ -1069,32 +1096,6 @@
     ]
   },
   {
-    "name": "Close",
-    "canonicalKey": "close",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/close"
-    ],
-    "sourceProjects": [
-      "AIPawnShopSecondhandDealer"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "server/routes/cash-drawer.js:116",
-        "route": "/:id/close",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
-      }
-    ]
-  },
-  {
     "name": "Counterfeit Check",
     "canonicalKey": "check counterfeit",
     "aliases": [],
@@ -1194,6 +1195,32 @@
         "sourceProject": "AIPawnShopSecondhandDealer",
         "path": "server/routes/reports.js:170",
         "route": "/daily-summary",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Demand Advice",
+    "canonicalKey": "advice demand",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/ai/demand-advice"
+    ],
+    "sourceProjects": [
+      "AIVendingMachineNetworkManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/fulfillmentWorkflow.js:7",
+        "route": "/ai/demand-advice",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       }
     ]
@@ -1371,7 +1398,7 @@
   },
   {
     "name": "Frontend Has13 Themed Pages Buyermatch Materialva Page",
-    "canonicalKey": "buyermatch frontend has13 materialva pages themed",
+    "canonicalKey": "buyermatch frontend has13 materialva page themed",
     "aliases": [],
     "kinds": [
       "page"
@@ -1397,7 +1424,7 @@
   },
   {
     "name": "Gap Auctions Without Auction",
-    "canonicalKey": "auction auctions gap without",
+    "canonicalKey": "auction gap without",
     "aliases": [
       "Gap Auctions Without Auction Page"
     ],
@@ -1483,7 +1510,7 @@
   },
   {
     "name": "Gap Customers Without Customer",
-    "canonicalKey": "customer customers gap without",
+    "canonicalKey": "customer gap without",
     "aliases": [
       "Gap Customers Without Customer Page"
     ],
@@ -1585,7 +1612,7 @@
   },
   {
     "name": "Gap Limited Atf Firearms Tracking Integration Some Int",
-    "canonicalKey": "atf firearms gap int integration limited some tracking",
+    "canonicalKey": "atf firearm gap int integration limited some tracking",
     "aliases": [
       "Gap Limited Atf Firearms Tracking Integration Some Int Page"
     ],
@@ -1902,7 +1929,7 @@
   },
   {
     "name": "Gap No Integration With Ncic Stolen Goods Databases Fb",
-    "canonicalKey": "databases fb gap goods integration ncic no stolen with",
+    "canonicalKey": "database fb gap good integration ncic no stolen with",
     "aliases": [
       "Gap No Integration With Ncic Stolen Goods Databases Fb Page"
     ],
@@ -2065,7 +2092,7 @@
   },
   {
     "name": "Gap No Notifications Subsystem Alerts Only",
-    "canonicalKey": "alerts gap no notifications only subsystem",
+    "canonicalKey": "alert gap no notification only subsystem",
     "aliases": [],
     "kinds": [
       "page"
@@ -2253,7 +2280,7 @@
   },
   {
     "name": "Gap No Webhooks For Stolen",
-    "canonicalKey": "for gap no stolen webhooks",
+    "canonicalKey": "for gap no stolen webhook",
     "aliases": [
       "Gap No Webhooks For Stolen Page"
     ],
@@ -2362,6 +2389,32 @@
     ]
   },
   {
+    "name": "Impact",
+    "canonicalKey": "impact",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/listings/:id/impact"
+    ],
+    "sourceProjects": [
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/governedMarketplace.js:7",
+        "route": "/listings/:id/impact",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
     "name": "Impact Report Pdf",
     "canonicalKey": "impact pdf report",
     "aliases": [],
@@ -2410,6 +2463,220 @@
         "path": "server/routes/extensions.js:151",
         "route": "/idv/initiate",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Integrations",
+    "canonicalKey": "integration",
+    "aliases": [
+      "Integration Detail",
+      "Integrations Page"
+    ],
+    "kinds": [
+      "api",
+      "navigation",
+      "page"
+    ],
+    "routes": [
+      "/:id/integrations",
+      "/Integrations",
+      "/IntegrationsPage",
+      "/ai/integrations",
+      "/dashboard/integrations",
+      "/dashboard/settings/integrations",
+      "/integrations",
+      "/integrations/IntegrationDetail",
+      "ai/integrations",
+      "integrations"
+    ],
+    "sourceProjects": [
+      "AIFoodBankPantryManager",
+      "AIGhostKitchenNetworkManager",
+      "AIGolfCourseOperationsManager",
+      "AIMenuDigitizer",
+      "AIPawnShopSecondhandDealer",
+      "AIRVParkCampgroundManager",
+      "AISubscriptionBoxCurator",
+      "AITravelItineraryPlanner",
+      "AIVendingMachineNetworkManager",
+      "AIVirtualShowroomBuilder",
+      "AIWeddingPlanner",
+      "beautyhqio",
+      "homeservices",
+      "independentRestaurant",
+      "pos",
+      "repairShop"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/cemetery-memorial-park-manager",
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/classifytravelersecurity",
+      "retail-commerce-consumer/commercial-cleaning-operations",
+      "retail-commerce-consumer/food-bank-pantry-manager",
+      "retail-commerce-consumer/food-flow-order",
+      "retail-commerce-consumer/funeral-home-operations-manager",
+      "retail-commerce-consumer/inventory-forecasting",
+      "retail-commerce-consumer/local-service-directory",
+      "retail-commerce-consumer/marketplace-builder-platform",
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/recipe-meal-planner",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIRVParkCampgroundManager",
+        "path": "backend/governance/router.js:174",
+        "route": "/:id/integrations",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWeddingPlanner",
+        "path": "backend/governance/router.js:175",
+        "route": "/:id/integrations",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIGolfCourseOperationsManager",
+        "path": "server/governance/router.js:126",
+        "route": "/:id/integrations",
+        "originApp": "retail-commerce-consumer/funeral-home-operations-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "beautyhqio",
+        "path": "src/app/(dashboard)/integrations/page.tsx",
+        "route": "/integrations",
+        "originApp": "retail-commerce-consumer/local-service-directory"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "homeservices",
+        "path": "src/app/dashboard/settings/integrations/page.tsx",
+        "route": "/dashboard/settings/integrations",
+        "originApp": "retail-commerce-consumer/local-service-directory"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/integrations/page.tsx",
+        "route": "/dashboard/integrations",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/governance/router.js:156",
+        "route": "/:id/integrations",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/App.jsx:77",
+        "route": "ai/integrations",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/components/Layout.jsx:22",
+        "route": "/ai/integrations",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "frontend/src/pages/Integrations.jsx",
+        "route": "/Integrations",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pos",
+        "path": "frontend/src/pages/integrations/IntegrationDetail.tsx",
+        "route": "/integrations/IntegrationDetail",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pos",
+        "path": "frontend/src/App.tsx:145",
+        "route": "/integrations",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pos",
+        "path": "frontend/src/pages/Integrations.tsx",
+        "route": "/Integrations",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVirtualShowroomBuilder",
+        "path": "server/governance/router.js:174",
+        "route": "/:id/integrations",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/governance/router.js:175",
+        "route": "/:id/integrations",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITravelItineraryPlanner",
+        "path": "backend/src/routes/governedTravel.js:9",
+        "route": "/integrations",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFoodBankPantryManager",
+        "path": "backend/routes/governedPantry.js:11",
+        "route": "/:id/integrations",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIGhostKitchenNetworkManager",
+        "path": "backend/governance/router.js:126",
+        "route": "/:id/integrations",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "independentRestaurant",
+        "path": "src/components/layout/sidebar.tsx:51",
+        "route": "",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "independentRestaurant",
+        "path": "src/app/(dashboard)/integrations/page.tsx",
+        "route": "/integrations",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMenuDigitizer",
+        "path": "frontend/src/App.tsx:96",
+        "route": "integrations",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMenuDigitizer",
+        "path": "frontend/src/pages/IntegrationsPage.tsx",
+        "route": "/IntegrationsPage",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
       }
     ]
   },
@@ -2715,13 +2982,6 @@
       {
         "kind": "page",
         "sourceProject": "laundryServices",
-        "path": "frontend/src/App.jsx:84",
-        "route": "machines",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "laundryServices",
         "path": "frontend/src/pages/Machines.jsx",
         "route": "/Machines",
         "originApp": "retail-commerce-consumer/laundry-services"
@@ -2795,34 +3055,6 @@
     ],
     "evidence": [
       {
-        "kind": "api",
-        "sourceProject": "laundryServices",
-        "path": "backend/src/routes/machines.js:285",
-        "route": "/:id/maintenance",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/App.js:164",
-        "route": "/maintenance",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/pages/Dashboard.js:18",
-        "route": "/maintenance",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPressureWashingExteriorCleaning",
-        "path": "client/src/pages/features/Maintenance.js",
-        "route": "/features/Maintenance",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
         "kind": "page",
         "sourceProject": "AIRVParkCampgroundManager",
         "path": "frontend/src/App.jsx:94",
@@ -2852,10 +3084,38 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/App.js:164",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/pages/Dashboard.js:18",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "client/src/pages/features/Maintenance.js",
+        "route": "/features/Maintenance",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AIGolfCourseOperationsManager",
         "path": "client/src/pages/features/index.js:194",
         "route": "maintenance",
         "originApp": "retail-commerce-consumer/funeral-home-operations-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/machines.js:285",
+        "route": "/:id/maintenance",
+        "originApp": "retail-commerce-consumer/laundry-services"
       },
       {
         "kind": "page",
@@ -2886,27 +3146,6 @@
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
-        "kind": "navigation",
-        "sourceProject": "AIHotelRevenueManager",
-        "path": "client/src/components/Sidebar.jsx:44",
-        "route": "",
-        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHotelRevenueManager",
-        "path": "client/src/App.jsx:182",
-        "route": "/maintenance",
-        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIHotelRevenueManager",
-        "path": "client/src/pages/MaintenancePage.jsx",
-        "route": "/MaintenancePage",
-        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      },
-      {
         "kind": "page",
         "sourceProject": "AICommercialKitchenEquipmentMaintenance",
         "path": "frontend/src/App.jsx:74",
@@ -2933,6 +3172,27 @@
         "path": "frontend/src/pages/MaintenancePage.jsx",
         "route": "/MaintenancePage",
         "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "navigation",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "client/src/components/Sidebar.jsx:44",
+        "route": "",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "client/src/App.jsx:182",
+        "route": "/maintenance",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "client/src/pages/MaintenancePage.jsx",
+        "route": "/MaintenancePage",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
       }
     ]
   },
@@ -3178,7 +3438,7 @@
   },
   {
     "name": "No Marketplace Listings Or Seller Buyer Crud Backe Page",
-    "canonicalKey": "backe buyer crud listings marketplace no or seller",
+    "canonicalKey": "backe buyer crud listing marketplace no or seller",
     "aliases": [],
     "kinds": [
       "page"
@@ -3204,7 +3464,7 @@
   },
   {
     "name": "No Notification System Or Webhooks Page",
-    "canonicalKey": "no notification or webhooks",
+    "canonicalKey": "no notification or webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -3282,7 +3542,7 @@
   },
   {
     "name": "No Shipping Logistics Integration Page",
-    "canonicalKey": "integration logistics no shipping",
+    "canonicalKey": "integration logistic no shipping",
     "aliases": [],
     "kinds": [
       "page"
@@ -3303,6 +3563,126 @@
         "path": "frontend/src/pages/NoShippingLogisticsIntegrationPage.jsx",
         "route": "/NoShippingLogisticsIntegrationPage",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Optimize",
+    "canonicalKey": "optimize",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/optimize",
+      "/ai/optimize",
+      "/optimize",
+      "/team/optimize"
+    ],
+    "sourceProjects": [
+      "AICommercialCleaningOperations",
+      "AIFitnessCoach",
+      "AIInventoryForecasting",
+      "AIVendingMachineNetworkManager",
+      "AIVirtualShowroomBuilder",
+      "ai-food-flow-order",
+      "laundryServices",
+      "pestControl"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/commercial-cleaning-operations",
+      "retail-commerce-consumer/food-flow-order",
+      "retail-commerce-consumer/inventory-forecasting",
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/marketplace-builder-platform",
+      "retail-commerce-consumer/pet-health-monitor",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICommercialCleaningOperations",
+        "path": "backend/routes/routes.js:72",
+        "route": "/:id/optimize",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICommercialCleaningOperations",
+        "path": "backend/routes/workorders.js:60",
+        "route": "/:id/optimize",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/driverEarnings.js:6",
+        "route": "/optimize",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "laundryServices",
+        "path": "backend/src/routes/routes.js:331",
+        "route": "/:id/optimize",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFitnessCoach",
+        "path": "server/routes/ai.js:166",
+        "route": "/team/optimize",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "pestControl",
+        "path": "backend/src/routes/routes.js:68",
+        "route": "/optimize",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/planograms.js:75",
+        "route": "/ai/optimize",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/pricing.js:77",
+        "route": "/ai/optimize",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/routes.js:65",
+        "route": "/ai/optimize",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIInventoryForecasting",
+        "path": "backend/src/routes/expiryWasteOptimizer.js:15",
+        "route": "/optimize",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVirtualShowroomBuilder",
+        "path": "server/routes/pricing.js:60",
+        "route": "/:id/optimize",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "ai-food-flow-order",
+        "path": "server/src/routes/staff.ts:126",
+        "route": "/optimize",
+        "originApp": "retail-commerce-consumer/food-flow-order"
       }
     ]
   },
@@ -3533,7 +3913,6 @@
     "sourceProjects": [
       "AIVendingMachineNetworkManager",
       "homeservices",
-      "pestControl",
       "repairShop"
     ],
     "consolidatedFromApps": [
@@ -3548,13 +3927,6 @@
         "path": "src/app/dashboard/ai/predictive-maintenance/page.tsx",
         "route": "/dashboard/ai/predictive-maintenance",
         "originApp": "retail-commerce-consumer/local-service-directory"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "pestControl",
-        "path": "backend/src/routes/aiExtras.js:88",
-        "route": "/predictive-maintenance",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       },
       {
         "kind": "page",
@@ -3696,8 +4068,44 @@
     ]
   },
   {
+    "name": "Provider Requests",
+    "canonicalKey": "provider request",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/provider-requests",
+      "/listings/:id/provider-requests"
+    ],
+    "sourceProjects": [
+      "AICemeteryMemorialParkManager",
+      "AICircularEconomyUpcyclingMarketplace"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/cemetery-memorial-park-manager",
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICemeteryMemorialParkManager",
+        "path": "server/routes/governedCases.js:8",
+        "route": "/:id/provider-requests",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "backend/routes/governedMarketplace.js:8",
+        "route": "/listings/:id/provider-requests",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
     "name": "Rag Over Creator Tutorials And Circular Economy Gu Page",
-    "canonicalKey": "and circular creator economy gu over rag tutorials",
+    "canonicalKey": "and circular creator economy gu over rag tutorial",
     "aliases": [],
     "kinds": [
       "page"
@@ -3759,16 +4167,19 @@
     ],
     "routes": [
       "/Receipts",
+      "/privacy/deletions/:id/receipts",
       "/receipt",
       "/receipts"
     ],
     "sourceProjects": [
       "AIPawnShopSecondhandDealer",
+      "AITravelItineraryPlanner",
       "laundryServices",
       "pos"
     ],
     "consolidatedFromApps": [
       "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/classifytravelersecurity",
       "retail-commerce-consumer/inventory-forecasting",
       "retail-commerce-consumer/laundry-services"
     ],
@@ -3779,13 +4190,6 @@
         "path": "backend/src/routes/payments.js:264",
         "route": "/receipt",
         "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "pos",
-        "path": "src/routes/payments.ts:62",
-        "route": "/receipt",
-        "originApp": "retail-commerce-consumer/inventory-forecasting"
       },
       {
         "kind": "page",
@@ -3807,6 +4211,20 @@
         "path": "client/src/pages/Receipts.jsx",
         "route": "/Receipts",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "pos",
+        "path": "src/routes/payments.ts:62",
+        "route": "/receipt",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITravelItineraryPlanner",
+        "path": "backend/src/routes/governedTravel.js:18",
+        "route": "/privacy/deletions/:id/receipts",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
       }
     ]
   },
@@ -4221,13 +4639,6 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "pos",
-        "path": "src/routes/reports.ts:13",
-        "route": "/sales",
-        "originApp": "retail-commerce-consumer/inventory-forecasting"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIVendingMachineNetworkManager",
         "path": "frontend/src/App.jsx:69",
         "route": "sales",
@@ -4255,16 +4666,23 @@
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
+        "kind": "page",
+        "sourceProject": "pos",
+        "path": "src/routes/reports.ts:13",
+        "route": "/sales",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/financial.js:15",
+        "path": "backend/src/routes/financial.js:14",
         "route": "/truck/:truckId/sales",
         "originApp": "retail-commerce-consumer/food-flow-order"
       },
       {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/financial.js:43",
+        "path": "backend/src/routes/financial.js:42",
         "route": "/sales",
         "originApp": "retail-commerce-consumer/food-flow-order"
       }
@@ -4272,7 +4690,7 @@
   },
   {
     "name": "Sales By Machine",
-    "canonicalKey": "by machine sales",
+    "canonicalKey": "by machine sale",
     "aliases": [],
     "kinds": [
       "api"
@@ -4373,6 +4791,214 @@
     ]
   },
   {
+    "name": "Summary",
+    "canonicalKey": "summary",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/affiliate/summary",
+      "/api/analytics/summary",
+      "/fundraising/campaigns/:id/summary",
+      "/stats/summary",
+      "/summary",
+      "/truck/:truckId/sales/summary",
+      "/truck/:truckId/summary",
+      "/users/stats/summary"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager",
+      "AIHotelRevenueManager",
+      "AIInventoryForecasting",
+      "AIPawnShopSecondhandDealer",
+      "AIPetHealthMonitor",
+      "AISalonSpaBookingOptimizer",
+      "AIVendingMachineNetworkManager",
+      "AIWholesaleDistributionOptimizer",
+      "AIWineSpiritsinventorySommelier",
+      "AIYouthSportsLeagueManager",
+      "AiECommerceAgent",
+      "footTruck"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/classifytravelersecurity",
+      "retail-commerce-consumer/food-bank-pantry-manager",
+      "retail-commerce-consumer/food-flow-order",
+      "retail-commerce-consumer/inventory-forecasting",
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/pet-health-monitor",
+      "retail-commerce-consumer/pricing-optimizer",
+      "retail-commerce-consumer/tattoo-body-art-studio-manager",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "server/routes/payroll.js:19",
+        "route": "/summary",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "server/routes/reports.js:5",
+        "route": "/summary",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "server/routes/tips.js:21",
+        "route": "/summary",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPetHealthMonitor",
+        "path": "backend/src/index.js:65",
+        "route": "/api/analytics/summary",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "server/routes/financial-reports.js:123",
+        "route": "/summary",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "backend/src/routes/extensions.js:211",
+        "route": "/fundraising/campaigns/:id/summary",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/firearms.js:6",
+        "route": "/stats/summary",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/inventory.js:31",
+        "route": "/stats/summary",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/payments.js:6",
+        "route": "/stats/summary",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/precious-metals.js:49",
+        "route": "/stats/summary",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/telemetry.js:93",
+        "route": "/summary",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIInventoryForecasting",
+        "path": "backend/src/routes/orders.js:252",
+        "route": "/stats/summary",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIInventoryForecasting",
+        "path": "backend/src/routes/shipmentTracker.js:406",
+        "route": "/stats/summary",
+        "originApp": "retail-commerce-consumer/inventory-forecasting"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiECommerceAgent",
+        "path": "backend/src/routes/aiPass5.js:158",
+        "route": "/affiliate/summary",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiECommerceAgent",
+        "path": "backend/src/routes/index.js:3095",
+        "route": "/users/stats/summary",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWholesaleDistributionOptimizer",
+        "path": "server/routes/reports.js:29",
+        "route": "/summary",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWineSpiritsinventorySommelier",
+        "path": "backend/routes/inventory.js:6",
+        "route": "/stats/summary",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIWineSpiritsinventorySommelier",
+        "path": "backend/routes/sales.js:5",
+        "route": "/stats/summary",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIHotelRevenueManager",
+        "path": "server/routes/analytics.js:6",
+        "route": "/summary",
+        "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/dashboard.js:8",
+        "route": "/truck/:truckId/summary",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/financial.js:108",
+        "route": "/truck/:truckId/sales/summary",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/financial.js:354",
+        "route": "/truck/:truckId/summary",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "footTruck",
+        "path": "backend/src/routes/permits.js:263",
+        "route": "/truck/:truckId/summary",
+        "originApp": "retail-commerce-consumer/food-flow-order"
+      }
+    ]
+  },
+  {
     "name": "Sustainability Verify",
     "canonicalKey": "sustainability verify",
     "aliases": [],
@@ -4427,24 +5053,44 @@
     "canonicalKey": "telemetry",
     "aliases": [],
     "kinds": [
+      "api",
       "page"
     ],
     "routes": [
-      "/Telemetry"
+      "/Telemetry",
+      "/telemetry"
     ],
     "sourceProjects": [
+      "AICarWashChainOptimizer",
+      "AICommercialKitchenEquipmentMaintenance",
       "AIVendingMachineNetworkManager"
     ],
     "consolidatedFromApps": [
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
+      "retail-commerce-consumer/classifytravelersecurity",
+      "retail-commerce-consumer/generic-ordering-service-enhanced"
     ],
     "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AICarWashChainOptimizer",
+        "path": "backend/src/routes/operatingLifecycle.js:6",
+        "route": "/telemetry",
+        "originApp": "retail-commerce-consumer/generic-ordering-service-enhanced"
+      },
       {
         "kind": "page",
         "sourceProject": "AIVendingMachineNetworkManager",
         "path": "frontend/src/pages/Telemetry.jsx",
         "route": "/Telemetry",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AICommercialKitchenEquipmentMaintenance",
+        "path": "backend/routes/governedMaintenance.js:10",
+        "route": "/telemetry",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
       }
     ]
   },
@@ -4500,13 +5146,6 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIPersonalStylist",
-        "path": "backend/routes/aiAdvanced.js:343",
-        "route": "/trend-forecast",
-        "originApp": "retail-commerce-consumer/personal-stylist"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AICircularEconomyUpcyclingMarketplace",
         "path": "backend/routes/ai.js:221",
         "route": "/trend-forecast",
@@ -4532,6 +5171,13 @@
         "path": "frontend/src/tools.js:9",
         "route": "/tools/trend-forecast",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPersonalStylist",
+        "path": "backend/routes/aiAdvanced.js:343",
+        "route": "/trend-forecast",
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
@@ -4620,7 +5266,7 @@
   },
   {
     "name": "White Label Marketplace For Municipalities Running Page",
-    "canonicalKey": "for label marketplace municipalities running white",
+    "canonicalKey": "for label marketplace municipality running white",
     "aliases": [],
     "kinds": [
       "page"
