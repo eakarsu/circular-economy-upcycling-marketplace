@@ -10,12 +10,12 @@
     "AIPawnShopSecondhandDealer",
     "AIVendingMachineNetworkManager"
   ],
-  "featureCount": 128,
-  "candidateFeatureCount": 218,
-  "eliminatedSimilarFeatures": 90,
-  "evidenceCount": 363,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "featureCount": 132,
+  "candidateFeatureCount": 219,
+  "eliminatedSimilarFeatures": 87,
+  "evidenceCount": 378,
+  "aiPageCount": 13,
+  "sourceAIPageCount": 13,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -24,6 +24,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 85,
-  "featureVisibilityMode": "source-backed-fallback"
+  "visibleFeatureCount": 13,
+  "featureVisibilityMode": "seeded-or-ai"
 }

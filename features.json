@@ -83,9 +83,11 @@
     "canonicalKey": "ai appraise visual",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/inventory?tool=ai-visual-appraise",
       "/items/:id/ai-visual-appraise"
     ],
     "sourceProjects": [
@@ -95,6 +97,13 @@
       "retail-commerce-consumer/circular-economy-upcycling-marketplace"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Inventory.jsx:1",
+        "route": "/inventory?tool=ai-visual-appraise",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
@@ -1074,9 +1083,11 @@
     "canonicalKey": "check stolen",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/inventory?tool=check-stolen",
       "/items/:id/check-stolen"
     ],
     "sourceProjects": [
@@ -1087,6 +1098,13 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Inventory.jsx:1",
+        "route": "/inventory?tool=check-stolen",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
         "path": "server/routes/ai.js:747",
@@ -1096,13 +1114,50 @@
     ]
   },
   {
+    "name": "Compliance Check",
+    "canonicalKey": "check compliance",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-tools?tool=compliance-check",
+      "/compliance-check"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=compliance-check",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:979",
+        "route": "/compliance-check",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
     "name": "Counterfeit Check",
     "canonicalKey": "check counterfeit",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=counterfeit-check",
       "/counterfeit-check"
     ],
     "sourceProjects": [
@@ -1112,6 +1167,13 @@
       "retail-commerce-consumer/circular-economy-upcycling-marketplace"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=counterfeit-check",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
@@ -1148,6 +1210,32 @@
     ]
   },
   {
+    "name": "Customer Notifications",
+    "canonicalKey": "customer notification",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/notifications"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Notifications.jsx:1",
+        "route": "/notifications",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
     "name": "Customer Risk Score",
     "canonicalKey": "customer risk score",
     "aliases": [],
@@ -1169,6 +1257,55 @@
         "sourceProject": "AIPawnShopSecondhandDealer",
         "path": "server/routes/ai.js:485",
         "route": "/customer-risk-score",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Customers",
+    "canonicalKey": "customer",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "page"
+    ],
+    "routes": [
+      "/Customers",
+      "/customers"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Customers.jsx:1",
+        "route": "/customers",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:75",
+        "route": "/customers",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/components/Layout.jsx:29",
+        "route": "/customers",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/Customers.jsx",
+        "route": "/Customers",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       }
     ]
@@ -2828,9 +2965,11 @@
     "canonicalKey": "loan recommendation",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=loan-recommendation",
       "/loan-recommendation"
     ],
     "sourceProjects": [
@@ -2840,6 +2979,13 @@
       "retail-commerce-consumer/circular-economy-upcycling-marketplace"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=loan-recommendation",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
@@ -3201,9 +3347,11 @@
     "canonicalKey": "market price",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=market-price",
       "/market-price"
     ],
     "sourceProjects": [
@@ -3214,10 +3362,52 @@
     ],
     "evidence": [
       {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=market-price",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
         "path": "server/routes/ai.js:813",
         "route": "/market-price",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      }
+    ]
+  },
+  {
+    "name": "Market Trends",
+    "canonicalKey": "market trend",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai-tools?tool=market-trends",
+      "/market-trends"
+    ],
+    "sourceProjects": [
+      "AIPawnShopSecondhandDealer"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=market-trends",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "server/routes/ai.js:166",
+        "route": "/market-trends",
         "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       }
     ]
@@ -3337,9 +3527,11 @@
     "canonicalKey": "negotiation tips",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=negotiation-tips",
       "/negotiation-tips"
     ],
     "sourceProjects": [
@@ -3349,6 +3541,13 @@
       "retail-commerce-consumer/circular-economy-upcycling-marketplace"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=negotiation-tips",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
@@ -3906,35 +4105,16 @@
     "routes": [
       "/PredictiveMaintenance",
       "/ai/predictive-maintenance",
-      "/dashboard/ai/predictive-maintenance",
       "/predictive-maintenance",
       "ai/predictive-maintenance"
     ],
     "sourceProjects": [
-      "AIVendingMachineNetworkManager",
-      "homeservices",
-      "repairShop"
+      "AIVendingMachineNetworkManager"
     ],
     "consolidatedFromApps": [
-      "retail-commerce-consumer/circular-economy-upcycling-marketplace",
-      "retail-commerce-consumer/local-service-directory",
-      "retail-commerce-consumer/youth-sports-league-manager"
+      "retail-commerce-consumer/circular-economy-upcycling-marketplace"
     ],
     "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "homeservices",
-        "path": "src/app/dashboard/ai/predictive-maintenance/page.tsx",
-        "route": "/dashboard/ai/predictive-maintenance",
-        "originApp": "retail-commerce-consumer/local-service-directory"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "repairShop",
-        "path": "src/app/(dashboard)/dashboard/ai/predictive-maintenance/page.tsx",
-        "route": "/dashboard/ai/predictive-maintenance",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
       {
         "kind": "api",
         "sourceProject": "AIVendingMachineNetworkManager",
@@ -4331,9 +4511,11 @@
     "canonicalKey": "regulatory report",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=regulatory-report",
       "/regulatory-report"
     ],
     "sourceProjects": [
@@ -4343,6 +4525,13 @@
       "retail-commerce-consumer/circular-economy-upcycling-marketplace"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=regulatory-report",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
@@ -4485,9 +4674,11 @@
     "canonicalKey": "risk score",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=risk-score",
       "/risk-score"
     ],
     "sourceProjects": [
@@ -4497,6 +4688,13 @@
       "retail-commerce-consumer/circular-economy-upcycling-marketplace"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=risk-score",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
@@ -4800,7 +4998,6 @@
     "routes": [
       "/affiliate/summary",
       "/api/analytics/summary",
-      "/fundraising/campaigns/:id/summary",
       "/stats/summary",
       "/summary",
       "/truck/:truckId/sales/summary",
@@ -4817,7 +5014,6 @@
       "AIVendingMachineNetworkManager",
       "AIWholesaleDistributionOptimizer",
       "AIWineSpiritsinventorySommelier",
-      "AIYouthSportsLeagueManager",
       "AiECommerceAgent",
       "footTruck"
     ],
@@ -4831,8 +5027,7 @@
       "retail-commerce-consumer/personal-stylist",
       "retail-commerce-consumer/pet-health-monitor",
       "retail-commerce-consumer/pricing-optimizer",
-      "retail-commerce-consumer/tattoo-body-art-studio-manager",
-      "retail-commerce-consumer/youth-sports-league-manager"
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
     ],
     "evidence": [
       {
@@ -4869,13 +5064,6 @@
         "path": "server/routes/financial-reports.js:123",
         "route": "/summary",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIYouthSportsLeagueManager",
-        "path": "backend/src/routes/extensions.js:211",
-        "route": "/fundraising/campaigns/:id/summary",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       },
       {
         "kind": "api",
@@ -5243,9 +5431,11 @@
     "canonicalKey": "valuate",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-tools?tool=valuate",
       "/valuate"
     ],
     "sourceProjects": [
@@ -5255,6 +5445,13 @@
       "retail-commerce-consumer/circular-economy-upcycling-marketplace"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/AITools.jsx:1",
+        "route": "/ai-tools?tool=valuate",
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+      },
       {
         "kind": "api",
         "sourceProject": "AIPawnShopSecondhandDealer",
